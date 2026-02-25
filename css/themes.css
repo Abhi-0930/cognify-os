@@ -1,0 +1,76 @@
+/* ============================================
+   CognifyOS – Theme System
+   ============================================ */
+
+/* Dark Theme (default) — already defined in base.css */
+
+/* High Contrast Mode */
+[data-theme="high-contrast"] {
+    --bg-primary: #000000;
+    --bg-secondary: #0a0a0a;
+    --bg-tertiary: #141414;
+    --bg-card: rgba(20, 20, 20, 0.9);
+    --bg-glass: rgba(255, 255, 255, 0.05);
+
+    --text-primary: #ffffff;
+    --text-secondary: #d1d5db;
+    --text-tertiary: #9ca3af;
+
+    --border-subtle: rgba(255, 255, 255, 0.12);
+    --border-default: rgba(255, 255, 255, 0.18);
+
+    --accent-primary: #818cf8;
+    --accent-secondary: #a78bfa;
+}
+
+/* Midnight Blue Theme */
+[data-theme="midnight"] {
+    --bg-primary: #0c1222;
+    --bg-secondary: #131c31;
+    --bg-tertiary: #1a2540;
+    --bg-card: rgba(19, 28, 49, 0.8);
+
+    --accent-primary: #3b82f6;
+    --accent-primary-rgb: 59, 130, 246;
+    --accent-secondary: #6366f1;
+    --accent-cyan: #38bdf8;
+}
+
+/* Deep Purple Theme */
+[data-theme="deep-purple"] {
+    --bg-primary: #120b20;
+    --bg-secondary: #1a1030;
+    --bg-tertiary: #231840;
+    --bg-card: rgba(26, 16, 48, 0.8);
+
+    --accent-primary: #a855f7;
+    --accent-primary-rgb: 168, 85, 247;
+    --accent-secondary: #c084fc;
+    --accent-cyan: #d946ef;
+}
+
+/* Color-coding for modules */
+.theme-decision {
+    --module-color: var(--accent-primary);
+    --module-rgb: var(--accent-primary-rgb);
+}
+
+.theme-focus {
+    --module-color: var(--accent-cyan);
+    --module-rgb: var(--accent-cyan-rgb);
+}
+
+.theme-thought {
+    --module-color: var(--accent-emerald);
+    --module-rgb: var(--accent-emerald-rgb);
+}
+
+.theme-bias {
+    --module-color: var(--accent-amber);
+    --module-rgb: var(--accent-amber-rgb);
+}
+
+.theme-strategy {
+    --module-color: var(--accent-rose);
+    --module-rgb: var(--accent-rose-rgb);
+}

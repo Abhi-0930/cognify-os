@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="CognifyOS – A cognitive infrastructure system for decision intelligence, deep work, thought mapping, and bias tracking.">
+  <title>CognifyOS – Cognitive Operating System</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+</head>
+
+<body>
+  <div class="app" id="app">
+
+    <!-- ======== SIDEBAR ======== -->
+    <aside class="sidebar" id="sidebar" role="navigation" aria-label="Main Navigation">
+      <div class="sidebar-header">
+        <div class="sidebar-logo" aria-hidden="true">C</div>
+        <div class="sidebar-brand">
+          <span class="sidebar-brand-name">CognifyOS</span>
+          <span class="sidebar-brand-tag">Cognitive System</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a class="nav-item active" data-route="dashboard" role="link" aria-label="Go to Dashboard">
+          <span class="nav-item-icon" aria-hidden="true">📊</span>
+          <span class="nav-item-label">Dashboard</span>
+        </a>
+        <a class="nav-item" data-route="decision-lab" role="link" aria-label="Go to Decision Lab">
+          <span class="nav-item-icon" aria-hidden="true">⚖️</span>
+          <span class="nav-item-label">Decision Lab</span>
+        </a>
+        <a class="nav-item" data-route="deep-work" role="link" aria-label="Go to Deep Work">
+          <span class="nav-item-icon" aria-hidden="true">🎯</span>
+          <span class="nav-item-label">Deep Work</span>
+        </a>
+        <a class="nav-item" data-route="thought-graph" role="link" aria-label="Go to Thought Graph">
+          <span class="nav-item-icon" aria-hidden="true">🕸️</span>
+          <span class="nav-item-label">Thought Graph</span>
+        </a>
+
+        <div class="nav-section-label" style="margin-top:var(--space-md);">Analysis</div>
+        <a class="nav-item" data-route="bias-tracker" role="link" aria-label="Go to Bias Tracker">
+          <span class="nav-item-icon" aria-hidden="true">🧠</span>
+          <span class="nav-item-label">Bias Tracker</span>
+        </a>
+        <a class="nav-item" data-route="insights" role="link" aria-label="Go to Strategic Insights">
+          <span class="nav-item-icon" aria-hidden="true">💡</span>
+          <span class="nav-item-label">Strategic Insights</span>
+        </a>
+
+        <div class="nav-section-label" style="margin-top:var(--space-md);">System</div>
+        <a class="nav-item" data-route="settings" role="link" aria-label="Go to Settings">
+          <span class="nav-item-icon" aria-hidden="true">⚙️</span>
+          <span class="nav-item-label">Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div
+          style="padding:var(--space-sm) var(--space-md);font-size:var(--text-xs);color:var(--text-muted);display:flex;align-items:center;gap:6px;">
+          <span
+            style="width:8px;height:8px;border-radius:50%;background:var(--accent-emerald);box-shadow:0 0 6px var(--accent-emerald);"></span>
+          Press <kbd
+            style="background:var(--bg-tertiary);padding:1px 6px;border-radius:4px;font-family:var(--font-mono);font-size:10px;">?</kbd>
+          for shortcuts
+        </div>
+      </div>
+    </aside>
+
+    <!-- ======== MAIN CONTENT ======== -->
+    <main class="main-content">
+      <div id="page-content" class="animate-fade-in">
+        <!-- Pages rendered here by Router -->
+      </div>
+    </main>
+
+    <!-- ======== TOAST CONTAINER ======== -->
+    <div class="toast-container" id="toast-container"></div>
+
+  </div>
+
+  <!-- Scripts (non-module, works from file://) -->
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/pages2.js"></script>
+  <script src="js/pages3.js"></script>
+  <script src="js/ai/groqClient.js"></script>
+  <script src="js/boot.js"></script>
+</body>
+
+</html>
